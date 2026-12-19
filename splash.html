@@ -1,0 +1,18 @@
+<style>
+#splash{position:fixed;inset:0;z-index:999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#78e6ff 0%,#17b4f0 52%,#0475c6);font:700 17px/1.5 Arabic,Tahoma,Arial,sans-serif;color:#12203b;text-align:center}
+#splash:before{content:"";position:absolute;width:170vmax;aspect-ratio:1;opacity:.12;background:repeating-conic-gradient(from 8deg,#fff 0deg 8deg,transparent 8deg 20deg);pointer-events:none}
+#loadContent{width:min(75vw,360px);position:relative}
+#loadLogo{display:block;width:94%;margin:0 auto .9em;transform:rotate(-4deg);filter:drop-shadow(0 5px #15569270)}
+#loadRow{display:flex;align-items:center;gap:10px;font-size:clamp(14px,3.6vw,18px);justify-content:space-between}
+#loadMeter{background:#213957;display:flex;align-items:stretch;overflow:hidden;border:3px solid #111931;box-shadow:0 0 0 2px #fff,0 5px 0 #1273b7;border-radius:48px;height:23px;margin-top:9px}
+#loadFill{width:0;background:linear-gradient(#fff383,#ffcd0d 60%,#ff9610);border-radius:48px}
+#tryAgain{margin:1.3em auto 0;background:#ffde3b;border:3px solid #151e34;box-shadow:0 3px #151e34;border-radius:14px;padding:.32em 1.3em;font:inherit;cursor:pointer}
+@media(max-height:380px){#loadLogo{width:62%;margin-bottom:5px}}
+</style>
+<div id="splash" dir="rtl"><div id="loadContent">
+__LOGO__
+<div id="loadRow"><span id="loadMessage" role="status">بنجهّز السطح…</span><bdi id="loadPct">٠٪</bdi></div>
+<div id="loadMeter" role="progressbar" aria-label="تحميل اللعبة" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="loadFill"></div></div>
+<button id="tryAgain" hidden>حاول تاني</button>
+<noscript>فعّل جافاسكريبت عشان تفتح اللعبة.</noscript>
+</div></div>

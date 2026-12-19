@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#149fe9">
+<meta name="description" content="لعبة كاريكاتير مصرية على سطح في القاهرة. اسحب الباشا وارميه وافتح أدوات جديدة.">
+<title>طيّر الباشا • إصدار ٢٫٢</title>
+<link rel="preload" href="NotoKufiArabic-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="cairo.webp" as="image">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="stage">
+  <div id="sky"></div><div id="flash"></div>
+  <canvas id="game" aria-label="اسحب الباشا وارميه، أو دوس عليه عشان تستخدم الأداة" tabindex="0"></canvas>
+  <header>
+    <h1 aria-label="طيّر الباشا">
+      <svg viewBox="0 0 340 127" aria-hidden="true">
+        <defs>
+          <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffffa0"/><stop offset=".48" stop-color="#ffdd31"/><stop offset="1" stop-color="#ff9c04"/></linearGradient>
+          <g id="words" font-family="Kufi" font-weight="700" font-size="63" text-anchor="middle">
+            <text x="250" y="79" transform="rotate(5 250 79)">طيّر</text>
+            <text x="98" y="84" transform="rotate(-4 98 84)">الباشا</text>
+          </g>
+        </defs>
+        <g stroke="#15162a" stroke-linejoin="round" stroke-width="5" fill="#ffe133"><path d="M292 49l24 -23 -7 20 26 -2 -27 14 17 8 -28 0z"/><path d="M51 52L20 27l10 26 -24 -1 25 12 -13 9 32 -4z"/></g>
+        <g stroke-linejoin="round" transform="translate(-3 1) skewX(2)">
+          <use href="#words" stroke="white" stroke-width="23" y="4"/>
+          <use href="#words" stroke="#131930" stroke-width="16" y="6"/>
+          <use href="#words" stroke="#131930" stroke-width="15"/>
+          <use href="#words" stroke="#d83a23" fill="#d83a23" stroke-width="4" y="4"/>
+          <text font-family="Kufi" font-weight="700" font-size="63" text-anchor="middle" x="250" y="79" transform="rotate(5 250 79)" fill="#fff" stroke="white" stroke-width="1.5">طيّر</text>
+          <text font-family="Kufi" font-weight="700" font-size="63" text-anchor="middle" x="98" y="84" transform="rotate(-4 98 84)" fill="url(#gold)" stroke="#ffda1e" stroke-width="2">الباشا</text>
+        </g>
+      </svg>
+    </h1>
+    <div id="charge" role="meter" aria-label="عداد الهيصة" aria-valuenow="0" aria-valuemin="0" aria-valuemax="100">
+      <div class="charge-label"><span id="powerName">عدّاد الهيصة</span><span id="percent">0%</span></div>
+      <div class="meter"><div id="fill"></div></div>
+      <svg viewBox="0 0 60 79" aria-hidden="true"><path d="M25 6L53 4 36 29 55 27 11 74 22 43 4 45Z" fill="#fa8119" stroke="#151b32" stroke-width="6" stroke-linejoin="round"/><path d="M25 6L53 4 32 32 50 29 16 65 25 38 6 42Z" fill="#ffe726"/><path d="M28 9L43 8 29 12 11 37Z" fill="white"/></svg>
+    </div>
+    <div class="buttons">
+      <button id="sound" class="round" aria-label="اقفل الصوت" title="الصوت (M)"></button>
+      <button id="reset" class="round" aria-label="ابدأ من الصفر" title="صفّر كل التقدّم وأعد تحميل اللعبة (R)"><svg viewBox="0 0 32 32"><path d="M7 11A11 11 0 1 1 6 20" stroke="currentColor" fill="none" stroke-width="4" stroke-linecap="round"/><path d="M3 4L3 14 13 14Z" stroke="currentColor" stroke-linejoin="round" stroke-width="2.5" fill="currentColor"/></svg></button>
+      <button id="help" class="round" aria-label="طريقة اللعب" title="طريقة اللعب">؟</button>
+      <button id="bank" aria-label="الدكّان" title="الدكّان والمهمات (B)" aria-haspopup="dialog"><span class="bankPlus" aria-hidden="true">+</span><bdi id="balance">٠</bdi><span class="coin"></span></button>
+    </div>
+    <div id="captureBar">
+    <button id="audioPanel" aria-label="علبة الأصوات" title="علبة الأصوات (S)">
+      <svg viewBox="0 0 36 26" width="32" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="4.3" stroke-linecap="round"><path d="M4 11v4M11 7v12M18 3v20M25 8v10M32 11v4"/></svg><span>الأصوات</span>
+    </button>
+    <button id="shot" class="round" aria-label="صوّر اللقطة" title="صوّر اللقطة (P)"><svg viewBox="0 0 36 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M4 8h6l3-5h10l3 5h6q2 0 2 3v15q0 3-3 3H5q-3 0-3-3V11q0-3 2-3Z" fill="#36d1e7"/><circle cx="18" cy="18" r="7" fill="#fff"/><circle cx="18" cy="18" r="2.5" fill="#192440" stroke="none"/><path d="M27 12h4"/></svg></button>
+    </div>
+    <button id="night" class="round" aria-label="ليل ونهار"></button>
+    <button id="album" title="ألبوم الريأكشنات" aria-label="ألبوم الريأكشنات"><canvas width="115" height="115"></canvas><span id="collection" dir="ltr"></span></button>
+  </header>
+  <div id="hint">دوس أو اسحبني!<svg viewBox="0 0 146 73"><path d="M139 7C120 64 57 71 8 26 M8 26L18 58 M8 26L42 26" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M139 7C120 64 57 71 8 26 M8 26L18 58 M8 26L42 26" fill="none" stroke="#17223b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+  <div id="bubble"></div>
+  <div id="combo"></div>
+  <div id="toast" role="status"></div>
+  <div id="quip" aria-live="polite"></div>
+  <div id="dock">
+    <nav id="pages" aria-label="مجموعات الأدوات">
+      <button data-page="2">الاختراعات</button><button data-page="1">الترسانة</button><button data-page="0">الكلاسيك</button>
+    </nav>
+    <nav id="tools" aria-label="أدوات اللعب"></nav>
+  </div>
+  <div id="visits" dir="rtl" lang="ar-EG" hidden>
+    <svg viewBox="0 0 28 22" aria-hidden="true" focusable="false">
+      <path d="M1.7 11Q6.5 2.5 14 2.5T26.3 11Q21.5 19.5 14 19.5T1.7 11Z" fill="#fff7d7"/>
+      <circle cx="14" cy="11" r="6.4" fill="#ffcf2c" stroke="#152039" stroke-width="1.5"/>
+      <circle cx="14" cy="11" r="3.4" fill="#152039"/><circle cx="15.7" cy="9.2" r="1.45" fill="white"/>
+    </svg>
+    <span>عدد الزيارات</span>
+    <bdi id="visit-count" dir="ltr"></bdi>
+  </div>
+  <dialog id="info" aria-labelledby="heading">
+    <div class="inside">
+      <button class="round exit" aria-label="اقفل">×</button>
+      <h2 id="heading">بتتلعب إزاي؟</h2>
+      <div id="details"></div>
+      <button id="ok">يلا نلعب</button>
+    </div>
+  </dialog>
+</main>
+<script src="art.js"></script>
+<script src="audio-pack.js"></script>
+<script src="sound.js"></script>
+<script src="scenes.js"></script>
+<script src="motion.js"></script>
+<script src="game.js"></script>
+<script data-goatcounter="https://tayyarelbasha.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js" referrerpolicy="no-referrer"></script>
+<script src="visits.js"></script>
+</body></html>

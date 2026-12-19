@@ -1,0 +1,13 @@
+{
+  "name": "tayyar-el-basha",
+  "version": "2.2.0",
+  "private": true,
+  "scripts": {
+    "build": "python -X utf8 build.py",
+    "test": "npm run build && node engine.cjs && node visits.cjs && node worker-check.cjs",
+    "start": "python -m http.server 8080 --bind 127.0.0.1 --directory dist"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  }
+}
