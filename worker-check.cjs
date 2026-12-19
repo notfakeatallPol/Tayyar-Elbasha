@@ -15,8 +15,8 @@ const scope={
   if(offline)throw Error('Offline');
   let f=new URL(file.url||file);
   assert.equal(f.origin,new URL(origin).origin);
-  const data=fs.readFileSync('dist/'+f.pathname.slice(1));
-  return {ok:true,data,headers:{get:()=>file.endsWith('.html')?'text/html':'octet/stream'}}
+  const data=fs.readFileSync('dist/'+(f.pathname.slice(1)||'index.html'));
+  return {ok:true,data,headers:{get:()=>/(\.html|\/)$/.test(file)?'text/html':'octet/stream'}}
  }
 };
 function event(name,request){
@@ -32,7 +32,7 @@ vm.runInNewContext(fs.readFileSync('dist/sw.js','utf8'),scope);
   const response=await event('fetch',{method:'GET',mode:file.startsWith('assets/')?'cors':'navigate',url:origin+file});
   assert.deepEqual(response.data,fs.readFileSync('dist/'+(file.startsWith('assets/')?file:'index.html')))
  }
- for(const url of ['https://gc.zgo.at/count.js','https://tayyarelbasha.goatcounter.com/counter/TOTAL.json',origin+'other']){
+ for(const url of ['https://gc.zgo.at/count.js','https://example.goatcounter.com/counter/TOTAL.json',origin+'other']){
   assert.equal(event('fetch',{method:'GET',mode:'cors',url}),undefined)
  }
  console.log('Passed opt-in service worker install, activation, offline navigation, all',paths.length,'assets byte-for-byte, external exclusions')

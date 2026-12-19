@@ -33,7 +33,11 @@ js='GameBoot.start(()=>{\n'+js+'\n});'
 game=add('js/game.js',compile(js))
 css=Path('src/style.css').read_text().replace('@KUFIFONT@','../fonts/'+Path(media['kufi']).name).replace('@ARABICFONT@','../fonts/'+Path(media['arabic']).name)
 style=add('css/game.css',compile(css,'css'))
-visits=add('js/visits.js',compile(Path('tracker.js').read_text()+Path('src/visits.js').read_text()))
+# Visitor counting is off unless GOATCOUNTER_CODE names your own GoatCounter site.
+counter=os.environ.get('GOATCOUNTER_CODE','').strip()
+if counter and not re.fullmatch(r'[a-z0-9-]+',counter):raise SystemExit('GOATCOUNTER_CODE must be a GoatCounter site code')
+visits_source=(Path('tracker.js').read_text()+Path('src/visits.js').read_text()).replace('__GOATCOUNTER__',counter) if counter else 'void 0;'
+visits=add('js/visits.js',compile(visits_source))
 images={k.replace('-small','Small'):v for k,v in media.items() if v.endswith('.webp')}
 image_order=['face02', 'face19', 'flame', 'face03', 'face04', 'face07', 'travel-small', 'face16', 'face20', 'cairo', 'face06', 'face05', 'face00', 'travel', 'face01', 'face15', 'face18', 'face10', 'wardrobe', 'night', 'face12', 'steel', 'gear-small', 'steel-small', 'face08', 'flame-small', 'face09', 'face13', 'reactions', 'gear', 'suit', 'icebox', 'face14', 'face17', 'face11']
 images=dict(sorted(images.items(),key=lambda entry: image_order.index(entry[0].replace('Small','-small')) if entry[0].replace('Small','-small') in image_order else len(image_order)))
@@ -70,6 +74,6 @@ for sky in ['cairo','night']:
  report[sky]={'raw':sum(map(bytesize,initial)),'files':initial,'gzip':sum(len(gzip.compress((target/p).read_bytes(),6)) if Path(p).suffix in ['.js','.css','.html'] else bytesize(p) for p in initial)}
  assert report[sky]['raw']<2000000
 report.update(files=len(paths)+2,html=bytesize('index.html'),css=bytesize(style),js=bytesize(game),visits=bytesize(visits),total=sum(f.stat().st_size for f in target.rglob('*') if f.is_file()),audio=sum(bytesize(f) for f in paths if f.endswith('.mp3')),fonts=sum(bytesize(f) for f in paths if f.endswith('.woff2')),webp=sum(bytesize(f) for f in paths if f.endswith('.webp')),webpOld=sum(p.stat().st_size for p in source.glob('*.webp')))
-report.update(bundle=game,stylesheet=style,tracker=visits)
+report.update(counter=counter,bundle=game,stylesheet=style,tracker=visits)
 Path('report.json').write_text(pack(report))
 print('Built dist. First load (bytes):',report['cairo']['raw'], 'day /',report['night']['raw'],'night')

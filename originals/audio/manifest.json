@@ -1,0 +1,902 @@
+{
+  "sources": {
+    "address": [
+      "European Commission, Press statement by Abdel Fattah El-Sisi, Cairo, 17 March 2024. © European Union, 2026, CC BY 4.0. Excerpts shortened, filtered, faded and levelled.",
+      "https://commons.wikimedia.org/wiki/File:Press_statement_by_Abdel_Fattah_El-Sisi,_President_of_Egypt_-_2024.webm",
+      "https://audiovisual.ec.europa.eu/en/video/I-254672",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "may": [
+      "The White House, 21 May 2017. Arabic answers and audience laughter. Public domain recording, trimmed, filtered and levelled.",
+      "https://commons.wikimedia.org/wiki/File:President_Trump_Participates_in_a_Bilateral_Meeting_with_the_President_of_Egypt.webm"
+    ],
+    "april": [
+      "The White House, 3 April 2017. Arabic remarks. Public domain recording, trimmed, filtered and levelled.",
+      "https://commons.wikimedia.org/wiki/File:President_Trump_Meets_With_President_el-Sisi.webm"
+    ],
+    "fridge": [
+      "Conference, Sharm El Sheikh, 26 October 2016. Al Jazeera Mubasher. Extract, levelled, pauses shortened.",
+      "https://www.aljazeeramubasher.net/news/miscellaneous/2016/10/26/السيسيأقسم-بالله-لمدة-10-سنين-لا-يوجد-في",
+      "https://players.brightcove.net/665001583001/SbIxbVQ7a_default/index.html?videoId=5185461283001"
+    ],
+    "bottle": [
+      "Water bottle, mewpudding101, Freesound #265632. Trimmed, gain adjusted.",
+      "https://freesound.org/people/mewpudding101/sounds/265632/",
+      "https://creativecommons.org/publicdomain/zero/1.0/"
+    ]
+  },
+  "cuts": {
+    "stage": [
+      "address",
+      100.14,
+      101.915,
+      "مرحلة شديدة الأهمية"
+    ],
+    "won": [
+      "address",
+      105.728,
+      106.546,
+      "نجحنا معًا"
+    ],
+    "billion": [
+      "address",
+      147.59,
+      148.52,
+      "مليار يورو"
+    ],
+    "electric": [
+      "address",
+      193.485,
+      194.765,
+      "والربط الكهربائي"
+    ],
+    "more": [
+      "address",
+      216.405,
+      217.55,
+      "أهمية الاستمرار"
+    ],
+    "agreed": [
+      "address",
+      236.08,
+      237.16,
+      "واتفقنا"
+    ],
+    "reject": [
+      "address",
+      310.3,
+      311.84,
+      "جملة وتفصيلًا"
+    ],
+    "stop": [
+      "address",
+      359.762,
+      360.615,
+      "لن تتوقف"
+    ],
+    "welcome": [
+      "address",
+      379.29,
+      380.46,
+      "أرحب بكم مجددًا"
+    ],
+    "thanks": [
+      "address",
+      390.38,
+      391.224,
+      "وشكرًا جزيلًا"
+    ],
+    "go": [
+      "address",
+      395.55,
+      396.275,
+      "فلتتفضل"
+    ],
+    "ladies": [
+      "address",
+      213.205,
+      214.5,
+      "السيدات والسادة"
+    ],
+    "again": [
+      "may",
+      67.56,
+      68.285,
+      "مرة تانية"
+    ],
+    "stable": [
+      "may",
+      79.497,
+      80.675,
+      "ومستقرة جدًا"
+    ],
+    "power": [
+      "april",
+      166.235,
+      167.005,
+      "بكل قوة"
+    ],
+    "support": [
+      "april",
+      228.675,
+      229.925,
+      "داعم وبشدة"
+    ],
+    "laugh": [
+      "may",
+      123.805,
+      125.48,
+      "ضحك الجمهور"
+    ],
+    "grateful": [
+      "may",
+      42.695,
+      45.004,
+      "أنا بشكرك على إتاحة الفرصة إن أنا ألتقي بيك"
+    ],
+    "visit": [
+      "may",
+      62.22,
+      68.29,
+      "هيبقى أمر سعيد جدًا بالنسبة لنا في مصر"
+    ],
+    "reassure": [
+      "may",
+      75.73,
+      80.67,
+      "أنا بطمّنك فخامة الرئيس على مصر"
+    ],
+    "impossible": [
+      "may",
+      107.22,
+      110.18,
+      "ولكم شخصية متفردة قادرة على فعل المستحيل"
+    ],
+    "respect": [
+      "may",
+      104.945,
+      106.75,
+      "إحنا بنحترمكم ونقدركم"
+    ],
+    "evil": [
+      "april",
+      153.65,
+      156.86,
+      "هذا الفكر الشيطاني الخبيث"
+    ],
+    "point": [
+      "april",
+      222.21,
+      224.28,
+      "النقطة التانية أو الموضوع التاني"
+    ],
+    "deal": [
+      "april",
+      234.05,
+      235.03,
+      "صفقة القرن"
+    ],
+    "strong": [
+      "april",
+      226.14,
+      227.18,
+      "وبقوة أيضًا"
+    ],
+    "allow": [
+      "address",
+      78.86,
+      80.88,
+      "اسمحوا لي في البداية أن أرحب بكم"
+    ],
+    "leap": [
+      "address",
+      106.53,
+      108.87,
+      "في تحقيق نقلة نوعية في شراكتنا"
+    ],
+    "package": [
+      "address",
+      140.34,
+      142.53,
+      "بحزمة مالية لدعم الاقتصاد المصري"
+    ],
+    "seven": [
+      "address",
+      145.32,
+      148.57,
+      "حوالي سبعة… سبعة وأربعة من عشرة مليار يورو"
+    ],
+    "tech": [
+      "address",
+      155.29,
+      156.36,
+      "والدعم الفني"
+    ],
+    "market": [
+      "address",
+      180.78,
+      181.85,
+      "في السوق المصرية"
+    ],
+    "energy": [
+      "address",
+      188.57,
+      189.81,
+      "في مجال الطاقة"
+    ],
+    "gas": [
+      "address",
+      192.012,
+      193.14,
+      "الغاز الطبيعي"
+    ],
+    "clean": [
+      "address",
+      199.13,
+      200.77,
+      "كمصدر للطاقة النظيفة"
+    ],
+    "audience": [
+      "address",
+      256.035,
+      257.3,
+      "الحضور الكريم"
+    ],
+    "cease": [
+      "address",
+      271.478,
+      273.85,
+      "الوقف الفوري لإطلاق النار"
+    ],
+    "urgent": [
+      "address",
+      282.0,
+      283.82,
+      "بشكل فوري وغير مشروط"
+    ],
+    "refuse": [
+      "address",
+      309.01,
+      311.86,
+      "وهو ما ترفضه مصر جملة وتفصيلًا"
+    ],
+    "crisis": [
+      "address",
+      329.575,
+      330.36,
+      "لحل الأزمة"
+    ],
+    "end": [
+      "address",
+      346.2,
+      347.96,
+      "أود أن أختتم كلمتي"
+    ],
+    "effort": [
+      "address",
+      279.18,
+      280.78,
+      "لبذل المزيد من الجهد"
+    ],
+    "challenge": [
+      "address",
+      216.41,
+      219.88,
+      "أهمية الاستمرار في مواجهة التحديات المشتركة"
+    ],
+    "fullstop": [
+      "address",
+      281.08,
+      283.82,
+      "وقف إطلاق النار بشكل فوري وغير مشروط"
+    ],
+    "invest": [
+      "address",
+      164.645,
+      166.855,
+      "على عقد مؤتمر للاستثمار"
+    ],
+    "result": [
+      "address",
+      105.515,
+      108.97,
+      "إذ نجحنا معًا في تحقيق نقلة نوعية في شراكتنا"
+    ],
+    "fullpower": [
+      "address",
+      192.004,
+      194.765,
+      "الغاز الطبيعي أو الربط الكهربائي"
+    ],
+    "fullmoney": [
+      "address",
+      142.91,
+      148.6,
+      "وتتكوّن هذه الحزمة التي تبلغ حوالي سبعة…"
+    ],
+    "fullenergy": [
+      "address",
+      196.57,
+      200.8,
+      "في مجال إنتاج الهيدروجين الأخضر كمصدر للطاقة النظيفة"
+    ],
+    "steadfast": [
+      "april",
+      224.43,
+      229.644,
+      "هتجدوني وبقوة أيضًا داعم وبشدة"
+    ],
+    "sure": [
+      "april",
+      235.05,
+      238.397,
+      "اللي أنا متأكد إن فخامة الرئيس هيستطيع أن ينجزها"
+    ],
+    "sir": [
+      "april",
+      163.77,
+      164.905,
+      "فخامة الرئيس"
+    ],
+    "admire": [
+      "april",
+      144.695,
+      149.66,
+      "وإعجابي الشديد بشخصية الرئيس المتفرّدة"
+    ],
+    "fullrespect": [
+      "may",
+      104.136,
+      110.23,
+      "فخامة الرئيس، نحن بنحترمكم ونقدركم ولكم شخصية متفرّدة قادرة على فعل المستحيل"
+    ],
+    "appreciate": [
+      "may",
+      40.65,
+      45.12,
+      "شكرًا فخامة الرئيس وأنا بشكرك على إتاحة الفرصة دي إن أنا ألتقي بيك"
+    ],
+    "focus": [
+      "address",
+      185.968,
+      189.85,
+      "تركيزًا خاصًا على تعزيز التعاون في مجال الطاقة"
+    ],
+    "solve": [
+      "address",
+      327.486,
+      330.393,
+      "قد استعرضت باستفاضة الجهود المصرية الرامية لحل الأزمة"
+    ],
+    "approach": [
+      "address",
+      333.963,
+      336.77,
+      "بمنظور شامل ومتكامل"
+    ],
+    "gasline": [
+      "address",
+      190.094,
+      194.79,
+      "سواء فيما يتعلق بمجال الغاز الطبيعي أو الربط الكهربائي"
+    ],
+    "wateronly": [
+      "fridge",
+      71.185,
+      77.5,
+      "تلاجتي كان فيها ميّه بس",
+      [
+        [
+          71.185,
+          72.98
+        ],
+        [
+          73.74,
+          77.5
+        ]
+      ]
+    ],
+    "watershort": [
+      "fridge",
+      73.77,
+      75.69,
+      "ميّه بس • السريعة",
+      [
+        [
+          73.77,
+          75.69
+        ]
+      ]
+    ],
+    "bottle": [
+      "bottle",
+      0.09,
+      0.93,
+      "ميّه في الإزازة",
+      [
+        [
+          0.09,
+          0.93
+        ]
+      ]
+    ]
+  },
+  "clips": {
+    "wateronly": {
+      "group": "voice",
+      "label": "تلاجتي كان فيها ميّه بس"
+    },
+    "watershort": {
+      "group": "voice",
+      "label": "ميّه بس • السريعة"
+    },
+    "bottle": {
+      "group": "fx",
+      "label": "ميّه في الإزازة"
+    },
+    "stage": {
+      "group": "voice",
+      "label": "مرحلة شديدة الأهمية"
+    },
+    "won": {
+      "group": "voice",
+      "label": "نجحنا معًا"
+    },
+    "billion": {
+      "group": "voice",
+      "label": "مليار يورو"
+    },
+    "electric": {
+      "group": "voice",
+      "label": "والربط الكهربائي"
+    },
+    "more": {
+      "group": "voice",
+      "label": "أهمية الاستمرار"
+    },
+    "agreed": {
+      "group": "voice",
+      "label": "واتفقنا"
+    },
+    "reject": {
+      "group": "voice",
+      "label": "جملة وتفصيلًا"
+    },
+    "stop": {
+      "group": "voice",
+      "label": "لن تتوقف"
+    },
+    "welcome": {
+      "group": "voice",
+      "label": "أرحب بكم مجددًا"
+    },
+    "thanks": {
+      "group": "voice",
+      "label": "وشكرًا جزيلًا"
+    },
+    "go": {
+      "group": "voice",
+      "label": "فلتتفضل"
+    },
+    "ladies": {
+      "group": "voice",
+      "label": "السيدات والسادة"
+    },
+    "again": {
+      "group": "voice",
+      "label": "مرة تانية"
+    },
+    "stable": {
+      "group": "voice",
+      "label": "ومستقرة جدًا"
+    },
+    "power": {
+      "group": "voice",
+      "label": "بكل قوة"
+    },
+    "support": {
+      "group": "voice",
+      "label": "داعم وبشدة"
+    },
+    "laugh": {
+      "group": "fx",
+      "label": "ضحك الجمهور"
+    },
+    "punch0": {
+      "group": "fx",
+      "label": "بوكس"
+    },
+    "punch1": {
+      "group": "fx",
+      "label": "بوكس"
+    },
+    "slipper0": {
+      "group": "fx",
+      "label": "شبشب"
+    },
+    "slipper1": {
+      "group": "fx",
+      "label": "شبشب"
+    },
+    "tomato0": {
+      "group": "fx",
+      "label": "طماطم"
+    },
+    "tomato1": {
+      "group": "fx",
+      "label": "طماطم"
+    },
+    "stamp0": {
+      "group": "fx",
+      "label": "ختم"
+    },
+    "stamp1": {
+      "group": "fx",
+      "label": "ختم"
+    },
+    "zap0": {
+      "group": "fx",
+      "label": "كهربا"
+    },
+    "zap1": {
+      "group": "fx",
+      "label": "كهربا"
+    },
+    "wave0": {
+      "group": "fx",
+      "label": "تعويم"
+    },
+    "wave1": {
+      "group": "fx",
+      "label": "تعويم"
+    },
+    "bounce0": {
+      "group": "fx",
+      "label": "ارتداد"
+    },
+    "bounce1": {
+      "group": "fx",
+      "label": "ارتداد"
+    },
+    "horn": {
+      "group": "fx",
+      "label": "كلاكس"
+    },
+    "coin": {
+      "group": "fx",
+      "label": "جنيه"
+    },
+    "unlock": {
+      "group": "fx",
+      "label": "فتح أداة"
+    },
+    "tap": {
+      "group": "fx",
+      "label": "اختيار"
+    },
+    "whizz": {
+      "group": "fx",
+      "label": "طيران"
+    },
+    "grab": {
+      "group": "fx",
+      "label": "سحب"
+    },
+    "roll": {
+      "group": "fx",
+      "label": "طبلة"
+    },
+    "baladi": {
+      "group": "music",
+      "label": "هيصة"
+    },
+    "grateful": {
+      "group": "voice",
+      "label": "أنا بشكرك على إتاحة الفرصة إن أنا ألتقي بيك"
+    },
+    "visit": {
+      "group": "voice",
+      "label": "هيبقى أمر سعيد جدًا بالنسبة لنا في مصر"
+    },
+    "reassure": {
+      "group": "voice",
+      "label": "أنا بطمّنك فخامة الرئيس على مصر"
+    },
+    "impossible": {
+      "group": "voice",
+      "label": "ولكم شخصية متفردة قادرة على فعل المستحيل"
+    },
+    "respect": {
+      "group": "voice",
+      "label": "إحنا بنحترمكم ونقدركم"
+    },
+    "evil": {
+      "group": "voice",
+      "label": "هذا الفكر الشيطاني الخبيث"
+    },
+    "point": {
+      "group": "voice",
+      "label": "النقطة التانية أو الموضوع التاني"
+    },
+    "deal": {
+      "group": "voice",
+      "label": "صفقة القرن"
+    },
+    "strong": {
+      "group": "voice",
+      "label": "وبقوة أيضًا"
+    },
+    "allow": {
+      "group": "voice",
+      "label": "اسمحوا لي في البداية أن أرحب بكم"
+    },
+    "leap": {
+      "group": "voice",
+      "label": "في تحقيق نقلة نوعية في شراكتنا"
+    },
+    "package": {
+      "group": "voice",
+      "label": "بحزمة مالية لدعم الاقتصاد المصري"
+    },
+    "seven": {
+      "group": "voice",
+      "label": "حوالي سبعة… سبعة وأربعة من عشرة مليار يورو"
+    },
+    "tech": {
+      "group": "voice",
+      "label": "والدعم الفني"
+    },
+    "market": {
+      "group": "voice",
+      "label": "في السوق المصرية"
+    },
+    "energy": {
+      "group": "voice",
+      "label": "في مجال الطاقة"
+    },
+    "gas": {
+      "group": "voice",
+      "label": "الغاز الطبيعي"
+    },
+    "clean": {
+      "group": "voice",
+      "label": "كمصدر للطاقة النظيفة"
+    },
+    "audience": {
+      "group": "voice",
+      "label": "الحضور الكريم"
+    },
+    "cease": {
+      "group": "voice",
+      "label": "الوقف الفوري لإطلاق النار"
+    },
+    "urgent": {
+      "group": "voice",
+      "label": "بشكل فوري وغير مشروط"
+    },
+    "refuse": {
+      "group": "voice",
+      "label": "وهو ما ترفضه مصر جملة وتفصيلًا"
+    },
+    "crisis": {
+      "group": "voice",
+      "label": "لحل الأزمة"
+    },
+    "end": {
+      "group": "voice",
+      "label": "أود أن أختتم كلمتي"
+    },
+    "effort": {
+      "group": "voice",
+      "label": "لبذل المزيد من الجهد"
+    },
+    "challenge": {
+      "group": "voice",
+      "label": "أهمية الاستمرار في مواجهة التحديات المشتركة"
+    },
+    "fullstop": {
+      "group": "voice",
+      "label": "وقف إطلاق النار بشكل فوري وغير مشروط"
+    },
+    "invest": {
+      "group": "voice",
+      "label": "على عقد مؤتمر للاستثمار"
+    },
+    "result": {
+      "group": "voice",
+      "label": "إذ نجحنا معًا في تحقيق نقلة نوعية في شراكتنا"
+    },
+    "fullpower": {
+      "group": "voice",
+      "label": "الغاز الطبيعي أو الربط الكهربائي"
+    },
+    "fullmoney": {
+      "group": "voice",
+      "label": "وتتكوّن هذه الحزمة التي تبلغ حوالي سبعة…"
+    },
+    "fullenergy": {
+      "group": "voice",
+      "label": "في مجال إنتاج الهيدروجين الأخضر كمصدر للطاقة النظيفة"
+    },
+    "pop0": {
+      "group": "fx",
+      "label": "طلقة وارتداد 1"
+    },
+    "boom0": {
+      "group": "fx",
+      "label": "انفجار 1"
+    },
+    "flame0": {
+      "group": "fx",
+      "label": "لسعة نار 1"
+    },
+    "pop1": {
+      "group": "fx",
+      "label": "طلقة وارتداد 2"
+    },
+    "boom1": {
+      "group": "fx",
+      "label": "انفجار 2"
+    },
+    "flame1": {
+      "group": "fx",
+      "label": "لسعة نار 2"
+    },
+    "fuse": {
+      "group": "fx",
+      "label": "فتيل القنبلة"
+    },
+    "sting": {
+      "group": "fx",
+      "label": "شكّة الحقنة"
+    },
+    "treads": {
+      "group": "fx",
+      "label": "جنازير الدبابة"
+    },
+    "jet": {
+      "group": "fx",
+      "label": "ملكة السماء"
+    },
+    "slam": {
+      "group": "fx",
+      "label": "رزعة التلاجة"
+    },
+    "hinge": {
+      "group": "fx",
+      "label": "صوت المفصلة"
+    },
+    "frost": {
+      "group": "fx",
+      "label": "تجميد"
+    },
+    "ice": {
+      "group": "fx",
+      "label": "تكسير التلج"
+    },
+    "rocket": {
+      "group": "fx",
+      "label": "صاروخ العيد"
+    },
+    "fan": {
+      "group": "fx",
+      "label": "مروحة"
+    },
+    "saucer": {
+      "group": "fx",
+      "label": "سحب فضائي"
+    },
+    "clang": {
+      "group": "fx",
+      "label": "شاكوش"
+    },
+    "squish": {
+      "group": "fx",
+      "label": "اتفرش"
+    },
+    "flyby": {
+      "group": "fx",
+      "label": "هبوط اضطراري"
+    },
+    "thump": {
+      "group": "fx",
+      "label": "دبدبة"
+    },
+    "street": {
+      "group": "music",
+      "label": "زفّة عالسطح"
+    },
+    "cafe": {
+      "group": "music",
+      "label": "قهوة نصّ الليل"
+    },
+    "ring": {
+      "group": "music",
+      "label": "الدائري الساعة خمسة"
+    },
+    "nile": {
+      "group": "music",
+      "label": "فسحة عالكورنيش"
+    },
+    "steadfast": {
+      "group": "voice",
+      "label": "هتجدوني وبقوة أيضًا داعم وبشدة"
+    },
+    "sure": {
+      "group": "voice",
+      "label": "اللي أنا متأكد إن فخامة الرئيس هيستطيع أن ينجزها"
+    },
+    "sir": {
+      "group": "voice",
+      "label": "فخامة الرئيس"
+    },
+    "admire": {
+      "group": "voice",
+      "label": "وإعجابي الشديد بشخصية الرئيس المتفرّدة"
+    },
+    "fullrespect": {
+      "group": "voice",
+      "label": "فخامة الرئيس، نحن بنحترمكم ونقدركم ولكم شخصية متفرّدة قادرة على فعل المستحيل"
+    },
+    "appreciate": {
+      "group": "voice",
+      "label": "شكرًا فخامة الرئيس وأنا بشكرك على إتاحة الفرصة دي إن أنا ألتقي بيك"
+    },
+    "focus": {
+      "group": "voice",
+      "label": "تركيزًا خاصًا على تعزيز التعاون في مجال الطاقة"
+    },
+    "solve": {
+      "group": "voice",
+      "label": "قد استعرضت باستفاضة الجهود المصرية الرامية لحل الأزمة"
+    },
+    "approach": {
+      "group": "voice",
+      "label": "بمنظور شامل ومتكامل"
+    },
+    "gasline": {
+      "group": "voice",
+      "label": "سواء فيما يتعلق بمجال الغاز الطبيعي أو الربط الكهربائي"
+    },
+    "drive": {
+      "group": "fx",
+      "label": "خبطة مكتومة"
+    },
+    "iron": {
+      "group": "fx",
+      "label": "دقّة حديد"
+    },
+    "crackshot": {
+      "group": "fx",
+      "label": "طلقة وصدى"
+    },
+    "brass": {
+      "group": "fx",
+      "label": "رنّة الفارغ"
+    },
+    "torch": {
+      "group": "fx",
+      "label": "اندفاع اللهب"
+    },
+    "embers": {
+      "group": "fx",
+      "label": "طقطقة نار"
+    },
+    "slamrock": {
+      "group": "fx",
+      "label": "ارتطام بالبلاط"
+    },
+    "pass": {
+      "group": "fx",
+      "label": "صوت الهوا قبل الخبطة"
+    },
+    "push": {
+      "group": "fx",
+      "label": "ضغطة المكبس"
+    },
+    "slide": {
+      "group": "fx",
+      "label": "احتكاك بالسطح"
+    }
+  }
+}

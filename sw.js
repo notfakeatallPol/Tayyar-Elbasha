@@ -1,7 +1,7 @@
 // Opt-in full offline copy. No external analytics, user files or saved data are cached.
 const PREFIX='tayyar-'+self.registration.scope+'-';
 const CACHE=PREFIX+'__BUILD__';
-const root=new URL('./',self.location).href,entry=new URL('index.html',root).href;
+const root=new URL('./',self.location).href,entry=root;
 const paths=__PATHS__.map(p=>new URL(p,root).href);
 const known=new Set(paths);
 self.addEventListener('install',event=>event.waitUntil((async()=>{
@@ -30,7 +30,7 @@ self.addEventListener('fetch',event=>{
  const url=new URL(request.url);
  if(url.origin!==self.location.origin)return;
  url.search='';url.hash='';
- if(request.mode==='navigate'&&(url.href===root||url.href===entry)){
+ if(request.mode==='navigate'&&(url.href===root||url.href===new URL('index.html',root).href)){
   event.respondWith((async()=>{
    try{const res=await fetch(request);if(res.ok)return res}catch{}
    return (await caches.open(CACHE)).match(entry)

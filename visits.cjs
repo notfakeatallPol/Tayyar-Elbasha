@@ -5,14 +5,16 @@ const {readFileSync} = require('node:fs');
 const path = require('node:path');
 const read = name => readFileSync(path.join(__dirname, '..', name), 'utf8');
 
-const origin='https://tayyarelbasha.goatcounter.com';
-const source = readFileSync('src/visits.js','utf8');
+const origin='https://example.goatcounter.com';
+const source = readFileSync('src/visits.js','utf8').replaceAll('__GOATCOUNTER__','example');
 const html=readFileSync('dist/index.html','utf8');
 const report=JSON.parse(readFileSync('report.json','utf8'));
 const tracker=readFileSync('dist/'+report.tracker,'utf8');
-assert.equal(tracker.split('https://gc.zgo.at/count.js').length,2);
-assert(tracker.includes('https://tayyarelbasha.goatcounter.com/count'));
-assert(tracker.includes('data-goatcounter')&&tracker.includes('.async='));
+if(report.counter){
+ assert.equal(tracker.split('https://gc.zgo.at/count.js').length,2);
+ assert(tracker.includes('https://'+report.counter+'.goatcounter.com/count'));
+ assert(tracker.includes('data-goatcounter')&&tracker.includes('.async='));
+}else assert(!/goatcounter|zgo\.at/.test(tracker));
 assert(!tracker.includes('goatcounter-settings'));
 assert(!html.includes('gc.zgo.at'));assert(html.includes(report.tracker));
 assert.doesNotMatch(source, /localStorage|sessionStorage|goatcounter\.count\s*\(/);

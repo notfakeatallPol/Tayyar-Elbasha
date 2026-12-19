@@ -2,7 +2,7 @@
 // This optional read-only badge has no dependency on the game or its saved state.
 (() => {
   'use strict';
-  const url = 'https://tayyarelbasha.goatcounter.com/counter/TOTAL.json';
+  const url = 'https://__GOATCOUNTER__.goatcounter.com/counter/TOTAL.json';
   const badge = document.getElementById('visits');
   const value = document.getElementById('visit-count');
   let pending;
